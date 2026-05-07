@@ -1,0 +1,28 @@
+# Dipendenze
+node_modules/
+
+# CSS generato da Tailwind (si rigenera con il comando dev:css)
+src/output.css
+
+# Log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variabili d'ambiente
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
